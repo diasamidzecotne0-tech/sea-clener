@@ -1,0 +1,274 @@
+
+/* მთლიანი საიტის ძირითადი პარამეტრები */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* საიტის ძირითადი ფონი და ტექსტი */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f9fc;
+    color: #17334b;
+}
+
+/* ზედა მენიუ */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #0000000d;
+}
+
+/* ლოგო */
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #08a6c7;
+}
+
+/* მენიუს ღილაკები */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17334b;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #08a6c7;
+}
+
+/* მთავარი ნაწილი */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #e2f6fb, #ffffff);
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.small-title {
+    color: #079bbd;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* მთავარი ფოტო */
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px #123b5630;
+}
+
+/* საერთო ღილაკის დიზაინი */
+.btn {
+    display: inline-block;
+    background: #079fbd;
+    color: white;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #056d8b;
+    transform: translateY(-4px);
+}
+
+/* სექციების სათაურები */
+section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* ჩვენ შესახებ */
+.about {
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+/* ფუნქციების ნაწილი */
+.features {
+    padding: 80px 8%;
+    background: #eaf5f9;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #0000000c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* დემონსტრაციის ნაწილი */
+.demo {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.counter {
+    font-size: 55px;
+    font-weight: bold;
+    color: #079fbd;
+    margin-top: 25px;
+}
+
+.note {
+    font-size: 13px;
+    color: #667;
+    margin-top: 20px;
+}
+
+/* ბიზნესის ნაწილი */
+.business {
+    background: #eaf5f9;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.business-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #0000000c;
+}
+
+.price {
+    color: #079fbd;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.business-box p {
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+/* დასკვნის ნაწილი */
+.final-section {
+    background: #103b57;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.final-section p {
+    line-height: 1.8;
+}
+
+/* ქვედა ნაწილი */
+footer {
+    text-align: center;
+    background: #09283e;
+    color: white;
+    padding: 30px;
+    line-height: 2;
+}
+
+/* ტელეფონებისა და პატარა ეკრანებისთვის */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+}
